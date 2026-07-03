@@ -5,5 +5,5 @@ i'm an undergrad student pursuing b.tech - m.tech in cs & cybersecurity. i'm wor
 Buy me a coffee if you are here
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Anshulrajkumar&theme=dark&background=0a0a0f&border=ff6b35&stroke=ff6b35&ring=ff6b35&fire=ffcc00&currStreakNum=ffcc00&sideNums=ff6b35&currStreakLabel=ff6b35&sideLabels=c8a96e&dates=7a6a5a&font=VT323" alt="paragsarawgi" />
+  <a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=Anshulrajkumar&theme=black-ice&border_radius=4.3&card_width=491" alt="GitHub Streak" /></a>
 </p>
