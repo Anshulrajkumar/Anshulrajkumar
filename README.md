@@ -1,7 +1,5 @@
 I'm anshul
-
-a full stack developer and cybersecurity student.
-i'm an undergrad student pursuing b.tech - m.tech in cs & cybersecurity. i'm working on projects involving machine learning and making SaaS, making people work easier and simple.
+i'm an undergrad student and working on projects involving SaaS making people work easier and simple.
 Buy me a coffee if you are here
 
 <p align="center">
